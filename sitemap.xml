@@ -60,4 +60,18 @@
     <xhtml:link rel="alternate" hreflang="uz" href="https://ibnsinomedical.uz/uz/stomatolog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ibnsinomedical.uz/stomatolog/"/>
   </url>
+  <url>
+    <loc>https://ibnsinomedical.uz/ozonoterapiya/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ibnsinomedical.uz/ozonoterapiya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://ibnsinomedical.uz/uz/ozonoterapiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ibnsinomedical.uz/ozonoterapiya/"/>
+  </url>
+  <url>
+    <loc>https://ibnsinomedical.uz/uz/ozonoterapiya/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ibnsinomedical.uz/ozonoterapiya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://ibnsinomedical.uz/uz/ozonoterapiya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ibnsinomedical.uz/ozonoterapiya/"/>
+  </url>
 </urlset>
